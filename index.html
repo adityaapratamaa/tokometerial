@@ -1,981 +1,611 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-
-  <!-- ====== SEO PRIMARY ====== -->
-  <title>Toko Material Bangunan Terlengkap | Semen, Besi, Keramik, Cat & Alat Bangunan – Harga Terbaik</title>
-  <meta name="description" content="Toko material bangunan terlengkap & terpercaya. Jual semen, besi, keramik, cat, pipa, kayu, alat bangunan & lebih. Harga terbaik, pengiriman cepat ke lokasi proyek. Konsultasi gratis via WhatsApp 0895-6357-54671!">
-  <meta name="keywords" content="toko material bangunan, toko bahan bangunan, jual semen murah, jual besi beton SNI, jual keramik, jual cat tembok, alat bangunan, material konstruksi, toko bangunan terdekat, beli bahan bangunan online, semen portland, baja ringan, pipa PVC, harga material bangunan 2024">
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-  <meta name="author" content="Toko Material Bangunan">
-  <meta name="geo.region" content="ID">
-  <meta name="language" content="Indonesian">
-  <link rel="canonical" href="https://tokomaterialbangunan.com/">
-
-  <!-- ====== OPEN GRAPH ====== -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Toko Material Bangunan">
-  <meta property="og:title" content="Toko Material Bangunan Terlengkap – Harga Terbaik, Kualitas Terjamin">
-  <meta property="og:description" content="Material bangunan lengkap: semen, besi, keramik, cat, pipa, kayu & alat bangunan. Harga bersaing, pengiriman cepat, konsultasi gratis via WhatsApp!">
-  <meta property="og:url" content="https://tokomaterialbangunan.com/">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:locale" content="id_ID">
-
-  <!-- ====== TWITTER CARD ====== -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Toko Material Bangunan Terlengkap">
-  <meta name="twitter:description" content="Jual material bangunan lengkap & berkualitas. Konsultasi gratis via WhatsApp!">
-  <meta name="twitter:image" content="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80">
-
-  <!-- ====== SCHEMA.ORG STRUCTURED DATA ====== -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HardwareStore",
-    "name": "Toko Material Bangunan",
-    "description": "Toko material bangunan terlengkap menjual semen, besi, keramik, cat, alat bangunan dan berbagai macam material konstruksi dengan harga terbaik.",
-    "url": "https://tokomaterialbangunan.com/",
-    "logo": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=200&q=80",
-    "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
-    "telephone": "+6289563575467",
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "+6289563575467",
-      "contactType": "sales",
-      "availableLanguage": "Indonesian",
-      "contactOption": "TollFree"
-    },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-      "opens": "07:00",
-      "closes": "20:00"
-    },
-    "priceRange": "$$",
-    "hasMap": "https://maps.google.com",
-    "sameAs": ["https://wa.me/6289563575467"],
-    "offers": {
-      "@type": "AggregateOffer",
-      "offerCount": "5000",
-      "priceCurrency": "IDR",
-      "description": "Material bangunan lengkap termasuk semen, besi, keramik, cat, pipa, kayu dan alat bangunan"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "3000"
-    }
-  }
-  </script>
-
-  <!-- ====== FONTS ====== -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- ====== SWIPER ====== -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
-
-  <!-- ====== MAIN CSS ====== -->
-  <link rel="stylesheet" href="style.css">
-
-  <!-- VH Fix -->
-  <script>
-    (function(){
-      function setVH(){
-        document.documentElement.style.setProperty('--vh', (window.innerHeight * 0.01) + 'px');
-      }
-      setVH();
-      window.addEventListener('resize', setVH);
-      window.addEventListener('orientationchange', function(){ setTimeout(setVH, 150); });
-    })();
-  </script>
-
-  <style>
-  /* ====== HERO ANIMATION BARU: ALAT BANGUNAN 3D ====== */
-  .hero-tool-scene {
-    position: absolute;
-    inset: 0;
-    z-index: 2;
-    pointer-events: none;
-    overflow: hidden;
-  }
-
-  /* Palu animasi */
-  .tool-hammer {
-    position: absolute;
-    font-size: 64px;
-    animation: hammerStrike 2.5s ease-in-out infinite;
-    transform-origin: bottom right;
-    filter: drop-shadow(0 8px 24px rgba(249,115,22,0.5));
-    right: 12%;
-    top: 15%;
-    opacity: 0.85;
-    z-index: 3;
-  }
-  @keyframes hammerStrike {
-    0%   { transform: rotate(-30deg) scale(1); }
-    40%  { transform: rotate(20deg) scale(1.15); filter: drop-shadow(0 12px 32px rgba(249,115,22,0.9)); }
-    55%  { transform: rotate(15deg) scale(1.1); }
-    100% { transform: rotate(-30deg) scale(1); }
-  }
-
-  /* Gerinda berputar */
-  .tool-gear {
-    position: absolute;
-    font-size: 48px;
-    left: 8%;
-    bottom: 25%;
-    animation: gearSpin 3s linear infinite;
-    opacity: 0.6;
-    filter: drop-shadow(0 4px 16px rgba(255,165,0,0.4));
-  }
-  @keyframes gearSpin {
-    from { transform: rotate(0deg); }
-    to   { transform: rotate(360deg); }
-  }
-
-  /* Bata jatuh */
-  .tool-brick {
-    position: absolute;
-    font-size: 36px;
-    animation: brickDrop 3s ease-in-out infinite;
-    right: 25%;
-    bottom: 20%;
-    opacity: 0.7;
-    filter: drop-shadow(0 4px 12px rgba(0,0,0,0.3));
-  }
-  @keyframes brickDrop {
-    0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.7; }
-    50%       { transform: translateY(-18px) rotate(5deg); opacity: 1; }
-  }
-
-  /* Bor terbang */
-  .tool-drill {
-    position: absolute;
-    font-size: 44px;
-    left: 5%;
-    top: 30%;
-    animation: drillBuzz 1.2s ease-in-out infinite;
-    opacity: 0.65;
-    filter: drop-shadow(0 4px 16px rgba(249,115,22,0.4));
-  }
-  @keyframes drillBuzz {
-    0%, 100% { transform: translateX(0) rotate(-10deg); }
-    50%       { transform: translateX(6px) rotate(10deg); }
-  }
-
-  /* Partikel percikan las */
-  .spark {
-    position: absolute;
-    width: 5px; height: 5px;
-    border-radius: 50%;
-    background: var(--orange);
-    animation: sparkFly var(--dur, 1.5s) ease-out var(--delay, 0s) infinite;
-    opacity: 0;
-    right: 14%;
-    top: 28%;
-  }
-  @keyframes sparkFly {
-    0%   { transform: translate(0,0) scale(1); opacity: 1; }
-    100% { transform: translate(var(--tx,30px), var(--ty,-60px)) scale(0); opacity: 0; }
-  }
-
-  /* Garis konstruksi blueprint */
-  .hero-blueprint {
-    position: absolute;
-    inset: 0;
-    background-image:
-      linear-gradient(rgba(249,115,22,0.04) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(249,115,22,0.04) 1px, transparent 1px);
-    background-size: 48px 48px;
-    animation: blueprintPulse 8s ease-in-out infinite;
-    z-index: 1;
-  }
-  @keyframes blueprintPulse {
-    0%, 100% { opacity: 0.6; }
-    50%       { opacity: 1; }
-  }
-
-  /* Meteran/ruler animasi */
-  .tool-ruler {
-    position: absolute;
-    left: 50%;
-    top: 10%;
-    transform: translateX(-50%);
-    width: 180px;
-    height: 24px;
-    background: rgba(249,115,22,0.18);
-    border: 2px solid rgba(249,115,22,0.4);
-    border-radius: 4px;
-    animation: rulerExpand 3s ease-in-out infinite;
-    overflow: hidden;
-  }
-  .tool-ruler::before {
-    content: '';
-    position: absolute;
-    left: 0; top: 0;
-    height: 100%;
-    background: linear-gradient(90deg, rgba(249,115,22,0.5), transparent);
-    animation: rulerFill 3s ease-in-out infinite;
-  }
-  @keyframes rulerExpand {
-    0%, 100% { width: 80px; opacity: 0.5; }
-    50%       { width: 180px; opacity: 1; }
-  }
-  @keyframes rulerFill {
-    0%, 100% { width: 30%; }
-    50%       { width: 100%; }
-  }
-
-  /* Counter badge animasi masuk */
-  .hero-badge-count {
-    position: absolute;
-    bottom: 60px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: linear-gradient(135deg, rgba(249,115,22,0.9), rgba(234,88,12,0.95));
-    color: white;
-    padding: 10px 24px;
-    border-radius: 50px;
-    font-family: var(--font-head);
-    font-weight: 900;
-    font-size: 15px;
-    letter-spacing: 0.05em;
-    box-shadow: 0 8px 32px rgba(249,115,22,0.5);
-    animation: badgePop 4s ease-in-out infinite;
-    white-space: nowrap;
-    z-index: 5;
-    display: none; /* shown on desktop */
-  }
-  @keyframes badgePop {
-    0%, 100% { transform: translateX(-50%) translateY(0) scale(1); }
-    50%       { transform: translateX(-50%) translateY(-6px) scale(1.04); }
-  }
-
-  /* Progress bar konstruksi di bagian bawah hero */
-  .hero-construct-bar {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    height: 4px;
-    background: linear-gradient(90deg, var(--orange), #FFD700, var(--orange));
-    background-size: 200% 100%;
-    animation: constructFlow 2s linear infinite;
-    width: 100%;
-    z-index: 5;
-  }
-  @keyframes constructFlow {
-    0%   { background-position: 0% center; }
-    100% { background-position: 200% center; }
-  }
-
-  /* Efek ketukan palu - ripple */
-  .hammer-ripple {
-    position: absolute;
-    right: 11%;
-    top: 22%;
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    border: 2px solid rgba(249,115,22,0.5);
-    animation: rippleOut 2.5s ease-out infinite;
-    pointer-events: none;
-    z-index: 2;
-  }
-  .hammer-ripple:nth-child(2) { animation-delay: 0.5s; opacity: 0.5; }
-  .hammer-ripple:nth-child(3) { animation-delay: 1s; opacity: 0.3; }
-  @keyframes rippleOut {
-    0%   { transform: scale(0.5); opacity: 0.8; }
-    100% { transform: scale(3.5); opacity: 0; }
-  }
-
-  /* Teks typing effect kecil */
-  .hero-typing-tag {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: rgba(0,0,0,0.35);
-    backdrop-filter: blur(8px);
-    border: 1px solid rgba(249,115,22,0.35);
-    color: rgba(255,255,255,0.9);
-    padding: 6px 14px;
-    border-radius: 6px;
-    font-size: 12px;
-    font-weight: 600;
-    margin-bottom: 8px;
-    letter-spacing: 0.05em;
-  }
-  .typing-cursor {
-    display: inline-block;
-    width: 2px; height: 14px;
-    background: var(--orange);
-    animation: blink 0.9s step-end infinite;
-    vertical-align: middle;
-    margin-left: 2px;
-  }
-  @keyframes blink { 0%,100%{ opacity:1; } 50%{ opacity:0; } }
-
-  /* ====== SCROLL REVEAL FIXES ====== */
-  .reveal-item {
-    opacity: 0;
-    transform: translateY(40px);
-    transition: opacity 0.7s cubic-bezier(0.25,0.46,0.45,0.94),
-                transform 0.7s cubic-bezier(0.25,0.46,0.45,0.94);
-    will-change: opacity, transform;
-  }
-  .reveal-item.reveal-delay  { transition-delay: 0.15s; }
-  .reveal-item.reveal-delay2 { transition-delay: 0.30s; }
-  .reveal-item.reveal-delay3 { transition-delay: 0.45s; }
-  .reveal-item.revealed {
-    opacity: 1 !important;
-    transform: translateY(0) !important;
-  }
-
-  /* Reveal dari kiri */
-  .reveal-left {
-    opacity: 0;
-    transform: translateX(-40px);
-    transition: opacity 0.7s ease, transform 0.7s ease;
-  }
-  .reveal-left.revealed { opacity: 1; transform: translateX(0); }
-
-  /* Reveal dari kanan */
-  .reveal-right {
-    opacity: 0;
-    transform: translateX(40px);
-    transition: opacity 0.7s ease, transform 0.7s ease;
-  }
-  .reveal-right.revealed { opacity: 1; transform: translateX(0); }
-
-  /* Scale in */
-  .reveal-scale {
-    opacity: 0;
-    transform: scale(0.88);
-    transition: opacity 0.6s ease, transform 0.6s ease;
-  }
-  .reveal-scale.revealed { opacity: 1; transform: scale(1); }
-
-  /* ====== DISPLAY pada tablet+ untuk badge count ====== */
-  @media (min-width: 1025px) {
-    .hero-badge-count { display: block; }
-  }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<title>Toko Material Bangunan Terlengkap | Semen, Besi, Keramik, Cat & Alat Bangunan</title>
+<meta name="description" content="Toko material bangunan terlengkap & terpercaya. Jual semen, besi, keramik, cat, pipa, kayu, alat bangunan & lebih. Harga terbaik, pengiriman cepat. Konsultasi gratis via WhatsApp!">
+<meta name="keywords" content="toko material bangunan, toko bahan bangunan, jual semen, jual besi beton, jual keramik, jual cat tembok, alat bangunan, material konstruksi, toko bangunan terdekat">
+<meta name="robots" content="index,follow">
+<meta name="author" content="Toko Material Bangunan">
+<link rel="canonical" href="https://tokomaterialbangunan.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Toko Material Bangunan Terlengkap - Harga Terbaik, Kualitas Terjamin">
+<meta property="og:description" content="Material bangunan lengkap: semen, besi, keramik, cat, pipa, kayu & alat bangunan. Harga bersaing, pengiriman cepat, konsultasi gratis!">
+<meta property="og:url" content="https://tokomaterialbangunan.com/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Toko Material Bangunan Terlengkap">
+<meta name="twitter:description" content="Jual material bangunan lengkap & berkualitas. Konsultasi gratis via WhatsApp!">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HardwareStore","name":"Toko Material Bangunan","description":"Toko material bangunan terlengkap menjual semen, besi, keramik, cat, alat bangunan dan berbagai macam material konstruksi.","telephone":"+6289563575467","contactPoint":{"@type":"ContactPoint","telephone":"+6289563575467","contactType":"sales","availableLanguage":"Indonesian"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"07:00","closes":"20:00"},"priceRange":"$$","hasMap":"https://maps.google.com"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="style.css">
+<script>(function(){function s(){document.documentElement.style.setProperty('--vh',(window.innerHeight*.01)+'px')}s();window.addEventListener('resize',s);window.addEventListener('orientationchange',function(){setTimeout(s,150)})})();</script>
 </head>
 <body>
 
-<!-- ======= SCROLL PROGRESS ======= -->
-<div id="scrollProgress" class="scroll-progress"></div>
+<div id="x-prog" class="x-prog-bar"></div>
 
-<!-- ======= PRELOADER ======= -->
-<div class="preloader" id="preloader">
-  <div class="preloader-inner">
-    <div class="preloader-icon">🏗️</div>
-    <div class="preloader-bar"><div class="preloader-fill"></div></div>
-    <p class="preloader-text">Memuat Toko Material…</p>
+<!-- PRELOADER -->
+<div class="x-loader" id="x-loader">
+  <div class="x-loader-inner">
+    <div class="x-loader-logo">
+      <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="4" y="28" width="8" height="16" fill="var(--amber)"/><rect x="16" y="20" width="8" height="24" fill="var(--amber)" opacity=".7"/><rect x="28" y="12" width="8" height="32" fill="var(--amber)" opacity=".5"/><rect x="40" y="4" width="8" height="40" fill="var(--amber)" opacity=".3"/></svg>
+    </div>
+    <div class="x-loader-track"><div class="x-loader-fill"></div></div>
+    <span class="x-loader-txt">Memuat…</span>
   </div>
 </div>
 
-<!-- ======= FLOATING WA BUTTON ======= -->
-<a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20ingin%20berkonsultasi%20mengenai%20kebutuhan%20material%20bangunan%20untuk%20proyek%20saya.%0A%0ABisa%20bantu%20saya%20untuk%3A%0A-%20Rekomendasi%20material%20yang%20tepat%0A-%20Estimasi%20kebutuhan%20dan%20harga%0A-%20Jadwal%20pengiriman%20ke%20lokasi%0A%0ATerima%20kasih!" class="wa-float" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
-  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
-  <span class="wa-float-text">Chat Sekarang</span>
+<!-- WA FLOAT -->
+<a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20ingin%20konsultasi%20material%20bangunan%20%F0%9F%8F%97%EF%B8%8F" class="x-wafloat" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
+  <span>Chat Sekarang</span>
 </a>
 
-<!-- ======= NAVBAR ======= -->
-<nav class="navbar" id="navbar">
-  <div class="container nav-inner">
-    <a href="#home" class="nav-logo">
-      <div class="logo-icon">🏗️</div>
-      <div class="logo-text">
-        <span class="logo-main">TOKO MATERIAL</span>
-        <span class="logo-sub">Bangunan Terlengkap</span>
+<!-- NAVBAR -->
+<nav class="x-nav" id="x-nav">
+  <div class="x-wrap x-nav-inner">
+    <a href="#home" class="x-nav-logo">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="2" y="18" width="6" height="12" rx="1" fill="var(--amber)"/><rect x="10" y="12" width="6" height="18" rx="1" fill="var(--amber)" opacity=".75"/><rect x="18" y="6" width="6" height="24" rx="1" fill="var(--amber)" opacity=".5"/><rect x="26" y="2" width="4" height="28" rx="1" fill="var(--amber)" opacity=".3"/></svg>
+      <div class="x-nav-brand">
+        <span class="x-brand-main">TOKO MATERIAL</span>
+        <span class="x-brand-sub">Bangunan Terlengkap</span>
       </div>
     </a>
-    <div class="nav-links">
+    <div class="x-nav-links">
       <a href="#produk">Produk</a>
       <a href="#keunggulan">Keunggulan</a>
       <a href="#layanan">Layanan</a>
       <a href="#testimoni">Testimoni</a>
       <a href="#faq">FAQ</a>
     </div>
-    <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20ingin%20berkonsultasi%20mengenai%20kebutuhan%20material%20bangunan.%20Mohon%20bantu%20saya%20mendapatkan%20penawaran%20terbaik%20dan%20informasi%20produk%20yang%20saya%20butuhkan.%0A%0ATerima%20kasih!" class="btn-nav-wa" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
+    <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20ingin%20konsultasi%20material%20bangunan%20%F0%9F%8F%97%EF%B8%8F" class="x-nav-cta" target="_blank" rel="noopener">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
       Konsultasi Gratis
     </a>
-    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+    <button class="x-hamburger" id="x-hamburger" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
   </div>
 </nav>
 
-<!-- ======= MOBILE MENU ======= -->
-<div class="mobile-menu" id="mobileMenu">
-  <div class="mobile-menu-header">
-    <div class="mobile-logo">
-      <span>🏗️</span>
+<!-- MOBILE MENU -->
+<div class="x-mmenu" id="x-mmenu">
+  <div class="x-mmenu-head">
+    <div class="x-mmenu-logo">
+      <svg width="24" height="24" viewBox="0 0 32 32" fill="none"><rect x="2" y="18" width="6" height="12" rx="1" fill="var(--amber)"/><rect x="10" y="12" width="6" height="18" rx="1" fill="var(--amber)" opacity=".75"/><rect x="18" y="6" width="6" height="24" rx="1" fill="var(--amber)" opacity=".5"/></svg>
       <span>Toko Material</span>
     </div>
-    <button class="mobile-close" id="mobileClose">✕</button>
+    <button class="x-mmenu-close" id="x-mmenu-close">✕</button>
   </div>
-  <nav class="mobile-nav">
-    <a href="#produk" class="mobile-nav-link">🧱 Produk Kami</a>
-    <a href="#keunggulan" class="mobile-nav-link">⭐ Keunggulan</a>
-    <a href="#layanan" class="mobile-nav-link">🚚 Layanan</a>
-    <a href="#testimoni" class="mobile-nav-link">💬 Testimoni</a>
-    <a href="#faq" class="mobile-nav-link">❓ FAQ</a>
+  <nav class="x-mnav">
+    <a href="#produk" class="x-mnav-a">Produk Kami</a>
+    <a href="#keunggulan" class="x-mnav-a">Keunggulan</a>
+    <a href="#layanan" class="x-mnav-a">Layanan</a>
+    <a href="#testimoni" class="x-mnav-a">Testimoni</a>
+    <a href="#faq" class="x-mnav-a">FAQ</a>
   </nav>
-  <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20ingin%20berkonsultasi%20mengenai%20kebutuhan%20material%20bangunan%20untuk%20proyek%20saya.%0A%0ABisa%20bantu%20saya%20untuk%3A%0A-%20Rekomendasi%20material%20yang%20tepat%0A-%20Estimasi%20kebutuhan%20dan%20harga%0A-%20Jadwal%20pengiriman%20ke%20lokasi%0A%0ATerima%20kasih!" target="_blank" rel="noopener" class="mobile-wa-btn">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
+  <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20ingin%20konsultasi%20material%20bangunan%20%F0%9F%8F%97%EF%B8%8F" target="_blank" rel="noopener" class="x-mwa">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
     Hubungi via WhatsApp
   </a>
 </div>
-<div class="mobile-overlay" id="mobileOverlay"></div>
+<div class="x-moverlay" id="x-moverlay"></div>
 
-<!-- ======= HERO SECTION ======= -->
-<section class="hero" id="home">
-
-  <!-- Background slides -->
-  <div class="hero-slides" id="heroSlides">
-    <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80')"></div>
-    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1600&q=80')"></div>
-    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=80')"></div>
+<!-- ═══════════════ HERO ═══════════════ -->
+<section class="x-hero" id="home">
+  <!-- Background image layer -->
+  <div class="x-hero-bg" id="x-hero-bg">
+    <div class="x-hbg-slide active" style="background-image:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80')"></div>
+    <div class="x-hbg-slide" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1600&q=80')"></div>
+    <div class="x-hbg-slide" style="background-image:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=80')"></div>
   </div>
-  <div class="hero-overlay"></div>
+  <!-- Dark gradient overlay -->
+  <div class="x-hero-veil"></div>
+  <!-- Subtle grid lines -->
+  <div class="x-hero-grid"></div>
 
-  <!-- Blueprint grid overlay -->
-  <div class="hero-blueprint"></div>
-
-  <!-- Animasi alat bangunan -->
-  <div class="hero-tool-scene" aria-hidden="true">
-    <!-- Palu ketuk -->
-    <div class="tool-hammer">🔨</div>
-    <!-- Ripple efek palu -->
-    <div class="hammer-ripple"></div>
-    <div class="hammer-ripple"></div>
-    <div class="hammer-ripple"></div>
-    <!-- Gear/Gerinda berputar -->
-    <div class="tool-gear">⚙️</div>
-    <!-- Bata melayang -->
-    <div class="tool-brick">🧱</div>
-    <!-- Bor getar -->
-    <div class="tool-drill">🔧</div>
-    <!-- Percikan las -->
-    <div class="spark" style="--dur:1.3s;--delay:0s;  --tx:25px;--ty:-55px;"></div>
-    <div class="spark" style="--dur:1.6s;--delay:0.3s;--tx:-20px;--ty:-70px;"></div>
-    <div class="spark" style="--dur:1.1s;--delay:0.6s;--tx:40px;--ty:-40px;"></div>
-    <div class="spark" style="--dur:1.8s;--delay:0.9s;--tx:-35px;--ty:-60px;"></div>
-    <div class="spark" style="--dur:1.4s;--delay:1.2s;--tx:15px;--ty:-80px;"></div>
-    <!-- Meteran -->
-    <div class="tool-ruler"></div>
-  </div>
-
-  <!-- Progress bar konstruksi -->
-  <div class="hero-construct-bar"></div>
-
-  <!-- Canvas partikel -->
-  <div class="hero-particles" id="heroParticles"></div>
-
-  <!-- Konten hero -->
-  <div class="container hero-content">
-    <div class="hero-left reveal-item">
-      <div class="hero-typing-tag">
-        <span>🏗️</span>
-        <span id="typingText">Material Bangunan Terlengkap</span>
-        <span class="typing-cursor"></span>
+  <div class="x-wrap x-hero-inner">
+    <div class="x-hero-left">
+      <!-- Eyebrow tag -->
+      <div class="x-hero-eyebrow x-reveal">
+        <span class="x-eye-dot"></span>
+        Material Bangunan Terlengkap
+        <span class="x-eye-check">✓</span>
       </div>
-      <div class="hero-badge">
-        <span class="badge-dot"></span>
-        Dipercaya 3.000+ Pelanggan ✅
-      </div>
-      <h1 class="hero-title">
-        Bangun Rumah<br>
-        <span class="hero-accent">Impian Anda</span><br>
-        <span class="hero-sub">Mulai dari Sini</span>
+      <!-- Main headline -->
+      <h1 class="x-hero-h1 x-reveal x-d1">
+        <span class="x-h1-line">Bangun Rumah</span>
+        <span class="x-h1-line x-h1-accent">Impian Anda</span>
+        <span class="x-h1-line x-h1-light">Mulai dari Sini</span>
       </h1>
-      <p class="hero-desc">
-        Semua kebutuhan bahan bangunan tersedia lengkap — <strong>semen, besi, keramik, cat, kayu, pipa</strong> dan ratusan item lainnya.
-        Harga terbaik, kualitas terjamin, antar ke lokasi Anda.
+      <p class="x-hero-desc x-reveal x-d2">
+        Semua kebutuhan bahan bangunan tersedia lengkap — <strong>semen, besi, keramik, cat, kayu, pipa</strong> dan ratusan item lainnya. Harga terbaik, kualitas terjamin, antar ke lokasi Anda.
       </p>
-      <div class="hero-actions">
-        <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20ingin%20berkonsultasi%20mengenai%20kebutuhan%20material%20bangunan%20untuk%20proyek%20saya.%0A%0ABerikut%20detail%20kebutuhan%20saya%3A%0A-%20Jenis%20proyek%20%3A%20......%0A-%20Luas%20bangunan%20%3A%20......%0A-%20Material%20yang%20dibutuhkan%20%3A%20......%0A%0AMohon%20bantu%20saya%20mendapatkan%20rekomendasi%20dan%20penawaran%20harga%20terbaik.%0ATerima%20kasih!" class="btn-primary" target="_blank" rel="noopener">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
-          Konsultasi Gratis WhatsApp
+      <div class="x-hero-actions x-reveal x-d3">
+        <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20ingin%20konsultasi%20material%20bangunan%20%F0%9F%8F%97%EF%B8%8F" class="x-btn-primary" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
+          Konsultasi Gratis
         </a>
-        <a href="#produk" class="btn-ghost">Lihat Produk →</a>
+        <a href="#produk" class="x-btn-ghost">Lihat Produk <span>→</span></a>
       </div>
-      <div class="hero-stats">
-        <div class="hero-stat">
-          <span class="stat-num" data-count="5000">0</span><span class="stat-suf">+</span>
-          <span class="stat-label">Produk Tersedia</span>
+
+      <!-- Stats row -->
+      <div class="x-hero-stats x-reveal x-d4">
+        <div class="x-stat">
+          <span class="x-stat-n" data-count="5000">0</span><span class="x-stat-s">+</span>
+          <span class="x-stat-l">Produk</span>
         </div>
-        <div class="stat-sep"></div>
-        <div class="hero-stat">
-          <span class="stat-num" data-count="10">0</span><span class="stat-suf">Thn</span>
-          <span class="stat-label">Pengalaman</span>
+        <div class="x-stat-div"></div>
+        <div class="x-stat">
+          <span class="x-stat-n" data-count="10">0</span><span class="x-stat-s">Thn</span>
+          <span class="x-stat-l">Pengalaman</span>
         </div>
-        <div class="stat-sep"></div>
-        <div class="hero-stat">
-          <span class="stat-num" data-count="3000">0</span><span class="stat-suf">+</span>
-          <span class="stat-label">Pelanggan Puas</span>
+        <div class="x-stat-div"></div>
+        <div class="x-stat">
+          <span class="x-stat-n" data-count="3000">0</span><span class="x-stat-s">+</span>
+          <span class="x-stat-l">Pelanggan</span>
         </div>
-        <div class="stat-sep"></div>
-        <div class="hero-stat">
-          <span class="stat-num" data-count="24">0</span><span class="stat-suf">Jam</span>
-          <span class="stat-label">Layanan WA</span>
+        <div class="x-stat-div"></div>
+        <div class="x-stat">
+          <span class="x-stat-n" data-count="24">0</span><span class="x-stat-s">Jam</span>
+          <span class="x-stat-l">Layanan WA</span>
         </div>
       </div>
     </div>
-    <div class="hero-right reveal-item reveal-delay">
-      <div class="hero-card-stack">
-        <div class="hcard hcard-1">
-          <div class="hcard-icon">🏠</div>
-          <div class="hcard-info">
+
+    <!-- Right panel: category cards -->
+    <div class="x-hero-right x-reveal x-d2">
+      <div class="x-hcards">
+        <div class="x-hcard">
+          <div class="x-hcard-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+          </div>
+          <div class="x-hcard-info">
             <strong>Bahan Struktur</strong>
-            <span>Semen • Besi • Bata</span>
+            <span>Semen · Besi · Bata</span>
           </div>
+          <div class="x-hcard-arrow">↗</div>
         </div>
-        <div class="hcard hcard-2">
-          <div class="hcard-icon">🎨</div>
-          <div class="hcard-info">
+        <div class="x-hcard">
+          <div class="x-hcard-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </div>
+          <div class="x-hcard-info">
             <strong>Finishing</strong>
-            <span>Cat • Keramik • Granit</span>
+            <span>Cat · Keramik · Granit</span>
           </div>
+          <div class="x-hcard-arrow">↗</div>
         </div>
-        <div class="hcard hcard-3">
-          <div class="hcard-icon">🔧</div>
-          <div class="hcard-info">
+        <div class="x-hcard">
+          <div class="x-hcard-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <div class="x-hcard-info">
             <strong>Alat Bangunan</strong>
-            <span>Bor • Gerinda • Palu</span>
+            <span>Bor · Gerinda · Palu</span>
           </div>
+          <div class="x-hcard-arrow">↗</div>
         </div>
-        <div class="hcard hcard-4">
-          <div class="hcard-icon">🚿</div>
-          <div class="hcard-info">
+        <div class="x-hcard">
+          <div class="x-hcard-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="x-hcard-info">
             <strong>Sanitasi</strong>
-            <span>Pipa • Kran • Closet</span>
+            <span>Pipa · Kran · Closet</span>
           </div>
+          <div class="x-hcard-arrow">↗</div>
         </div>
-        <div class="hero-badge-float">
-          <span>🚚</span>
-          <span>Antar ke Lokasi</span>
+        <!-- Delivery badge -->
+        <div class="x-hdelivery">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16,8 20,8 23,11 23,16 16,16 16,8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          <span>Antar ke Lokasi Proyek</span>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Hero slide dots -->
-  <div class="hero-dots">
-    <span class="hero-dot active" data-slide="0"></span>
-    <span class="hero-dot" data-slide="1"></span>
-    <span class="hero-dot" data-slide="2"></span>
+  <!-- Slide dots -->
+  <div class="x-hdots">
+    <button class="x-hdot active" data-s="0" aria-label="Slide 1"></button>
+    <button class="x-hdot" data-s="1" aria-label="Slide 2"></button>
+    <button class="x-hdot" data-s="2" aria-label="Slide 3"></button>
   </div>
 </section>
 
-<!-- ======= TICKER / MARQUEE ======= -->
-<div class="ticker-wrap">
-  <div class="ticker-track">
-    <span>🧱 Semen Portland</span>
-    <span>⚙️ Besi Beton SNI</span>
-    <span>🪵 Kayu Berkualitas</span>
-    <span>🎨 Cat Tembok Premium</span>
-    <span>🏠 Keramik & Granit</span>
-    <span>🔩 Alat Bangunan Lengkap</span>
-    <span>🚿 Pipa & Sanitasi</span>
-    <span>💡 Material Listrik</span>
-    <span>🏗️ Baja Ringan</span>
-    <span>🪣 Pasir & Agregat</span>
-    <span>🔨 Palu & Perkakas</span>
-    <span>🧱 Semen Portland</span>
-    <span>⚙️ Besi Beton SNI</span>
-    <span>🪵 Kayu Berkualitas</span>
-    <span>🎨 Cat Tembok Premium</span>
-    <span>🏠 Keramik & Granit</span>
-    <span>🔩 Alat Bangunan Lengkap</span>
-    <span>🚿 Pipa & Sanitasi</span>
-    <span>💡 Material Listrik</span>
+<!-- ═══════════════ TICKER ═══════════════ -->
+<div class="x-ticker">
+  <div class="x-ticker-track">
+    <span>Semen Portland</span><span class="x-tick-dot">◆</span>
+    <span>Besi Beton SNI</span><span class="x-tick-dot">◆</span>
+    <span>Kayu Berkualitas</span><span class="x-tick-dot">◆</span>
+    <span>Cat Tembok Premium</span><span class="x-tick-dot">◆</span>
+    <span>Keramik &amp; Granit</span><span class="x-tick-dot">◆</span>
+    <span>Alat Bangunan Lengkap</span><span class="x-tick-dot">◆</span>
+    <span>Pipa &amp; Sanitasi</span><span class="x-tick-dot">◆</span>
+    <span>Material Listrik</span><span class="x-tick-dot">◆</span>
+    <span>Baja Ringan</span><span class="x-tick-dot">◆</span>
+    <span>Pasir &amp; Agregat</span><span class="x-tick-dot">◆</span>
+    <span>Semen Portland</span><span class="x-tick-dot">◆</span>
+    <span>Besi Beton SNI</span><span class="x-tick-dot">◆</span>
+    <span>Kayu Berkualitas</span><span class="x-tick-dot">◆</span>
+    <span>Cat Tembok Premium</span><span class="x-tick-dot">◆</span>
+    <span>Keramik &amp; Granit</span><span class="x-tick-dot">◆</span>
+    <span>Alat Bangunan Lengkap</span><span class="x-tick-dot">◆</span>
   </div>
 </div>
 
-<!-- ======= PRODUK SECTION ======= -->
-<section class="section" id="produk">
-  <div class="container">
-    <div class="section-head reveal-item">
-      <div class="section-tag">Katalog Produk</div>
-      <h2 class="section-title">Semua Kebutuhan<br><span class="accent">Bangunan Anda</span></h2>
-      <p class="section-desc">Lebih dari 5.000 produk material bangunan tersedia, dari merek-merek terpercaya dengan harga kompetitif.</p>
+<!-- ═══════════════ PRODUK ═══════════════ -->
+<section class="x-sec" id="produk">
+  <div class="x-wrap">
+    <div class="x-sec-head x-reveal">
+      <div class="x-sec-tag">Katalog Produk</div>
+      <h2 class="x-sec-h2">Semua Kebutuhan<br><em>Bangunan Anda</em></h2>
+      <p class="x-sec-desc">Lebih dari 5.000 produk material bangunan tersedia, dari merek-merek terpercaya dengan harga kompetitif.</p>
     </div>
 
-    <div class="prod-tabs reveal-item">
-      <button class="prod-tab active" data-cat="all">Semua</button>
-      <button class="prod-tab" data-cat="struktur">Struktur</button>
-      <button class="prod-tab" data-cat="finishing">Finishing</button>
-      <button class="prod-tab" data-cat="sanitasi">Sanitasi</button>
-      <button class="prod-tab" data-cat="alat">Alat</button>
+    <div class="x-ptabs x-reveal">
+      <button class="x-ptab active" data-cat="all">Semua</button>
+      <button class="x-ptab" data-cat="struktur">Struktur</button>
+      <button class="x-ptab" data-cat="finishing">Finishing</button>
+      <button class="x-ptab" data-cat="sanitasi">Sanitasi</button>
+      <button class="x-ptab" data-cat="alat">Alat</button>
     </div>
 
-    <div class="prod-grid">
-      <!-- Semen -->
-      <div class="prod-card reveal-item" data-cat="struktur">
-        <div class="prod-img-wrap">
+    <div class="x-pgrid">
+      <div class="x-pcard x-reveal" data-cat="struktur">
+        <div class="x-pimg">
           <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80" alt="Semen bangunan berkualitas" loading="lazy">
-          <div class="prod-badge-tag">Terlaris</div>
+          <span class="x-pbadge">Terlaris</span>
         </div>
-        <div class="prod-body">
-          <div class="prod-cat-tag">Struktur</div>
+        <div class="x-pbody">
+          <span class="x-pcat">Struktur</span>
           <h3>Semen Portland</h3>
           <p>Semen berkualitas tinggi SNI, cocok untuk semua jenis konstruksi bangunan.</p>
-          <div class="prod-footer">
-            <span class="prod-price">Harga Terbaik</span>
-            <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20tertarik%20dengan%20produk%20*Semen%20Portland*%20yang%20ada%20di%20website%20Anda.%0A%0AMohon%20informasikan%3A%0A-%20Harga%20per%20sak%20%2F%20per%20ton%0A-%20Merek%20yang%20tersedia%0A-%20Minimum%20pembelian%0A-%20Estimasi%20pengiriman%20ke%20lokasi%20saya%0A%0ATerima%20kasih!" class="prod-btn" target="_blank" rel="noopener">Tanya Harga</a>
+          <div class="x-pfoot">
+            <span class="x-pprice">Harga Terbaik</span>
+            <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20mau%20tanya%20harga%20Semen" class="x-pbtn" target="_blank" rel="noopener">Tanya Harga</a>
           </div>
         </div>
       </div>
 
-      <!-- Besi Beton -->
-      <div class="prod-card reveal-item" data-cat="struktur">
-        <div class="prod-img-wrap">
+      <div class="x-pcard x-reveal" data-cat="struktur">
+        <div class="x-pimg">
           <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80" alt="Besi beton konstruksi" loading="lazy">
-          <div class="prod-badge-tag">SNI</div>
+          <span class="x-pbadge">SNI</span>
         </div>
-        <div class="prod-body">
-          <div class="prod-cat-tag">Struktur</div>
-          <h3>Besi Beton & Baja</h3>
+        <div class="x-pbody">
+          <span class="x-pcat">Struktur</span>
+          <h3>Besi Beton &amp; Baja</h3>
           <p>Besi ulir dan besi polos berbagai ukuran, berstandar SNI untuk konstruksi aman.</p>
-          <div class="prod-footer">
-            <span class="prod-price">Harga Kompetitif</span>
-            <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20ingin%20menanyakan%20stok%20dan%20harga%20*Besi%20Beton%20%26%20Baja*%20yang%20tersedia.%0A%0ADetail%20kebutuhan%20saya%3A%0A-%20Ukuran%20diameter%20%3A%20......%0A-%20Jumlah%20%3A%20......%20batang%0A-%20Lokasi%20pengiriman%20%3A%20......%0A%0AMohon%20info%20harga%20dan%20ketersediaan%20stoknya.%20Terima%20kasih!" class="prod-btn" target="_blank" rel="noopener">Tanya Harga</a>
+          <div class="x-pfoot">
+            <span class="x-pprice">Harga Kompetitif</span>
+            <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20mau%20tanya%20harga%20Besi%20Beton" class="x-pbtn" target="_blank" rel="noopener">Tanya Harga</a>
           </div>
         </div>
       </div>
 
-      <!-- Keramik -->
-      <div class="prod-card reveal-item reveal-delay" data-cat="finishing">
-        <div class="prod-img-wrap">
-          <img src="https://images.unsplash.com/photo-1615971677499-5467cbab01b0?auto=format&fit=crop&w=600&q=80" alt="Keramik lantai dan dinding" loading="lazy">
-          <div class="prod-badge-tag">Pilihan</div>
+      <div class="x-pcard x-reveal" data-cat="finishing">
+        <div class="x-pimg">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt="Keramik dan granit" loading="lazy">
+          <span class="x-pbadge x-pbadge-2">Premium</span>
         </div>
-        <div class="prod-body">
-          <div class="prod-cat-tag">Finishing</div>
-          <h3>Keramik & Granit</h3>
-          <p>Ribuan motif keramik dan granit untuk lantai dan dinding, berbagai ukuran.</p>
-          <div class="prod-footer">
-            <span class="prod-price">Mulai 50rb/m²</span>
-            <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20tertarik%20melihat%20koleksi%20*Keramik%20%26%20Granit*%20yang%20Anda%20miliki.%0A%0AKebutuhan%20saya%3A%0A-%20Ukuran%20%3A%20......%0A-%20Warna%2Fmotif%20%3A%20......%0A-%20Luas%20ruangan%20%3A%20......%20m%C2%B2%0A%0ABoleh%20dikirimkan%20katalog%20pilihan%20dan%20harga%20terbaiknya%3F%20Terima%20kasih!" class="prod-btn" target="_blank" rel="noopener">Tanya Harga</a>
+        <div class="x-pbody">
+          <span class="x-pcat">Finishing</span>
+          <h3>Keramik &amp; Granit</h3>
+          <p>Beragam motif dan ukuran keramik lantai, dinding, serta granit poles premium.</p>
+          <div class="x-pfoot">
+            <span class="x-pprice">Harga Variatif</span>
+            <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20mau%20tanya%20harga%20Keramik" class="x-pbtn" target="_blank" rel="noopener">Tanya Harga</a>
           </div>
         </div>
       </div>
 
-      <!-- Cat -->
-      <div class="prod-card reveal-item" data-cat="finishing">
-        <div class="prod-img-wrap">
-          <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80" alt="Cat tembok dan eksterior" loading="lazy">
-          <div class="prod-badge-tag">Premium</div>
+      <div class="x-pcard x-reveal" data-cat="finishing">
+        <div class="x-pimg">
+          <img src="https://images.unsplash.com/photo-1562259929-b4e1fd3aef09?auto=format&fit=crop&w=600&q=80" alt="Cat tembok premium" loading="lazy">
         </div>
-        <div class="prod-body">
-          <div class="prod-cat-tag">Finishing</div>
-          <h3>Cat Tembok & Eksterior</h3>
+        <div class="x-pbody">
+          <span class="x-pcat">Finishing</span>
+          <h3>Cat &amp; Plamir</h3>
           <p>Cat interior, eksterior, anti-jamur, waterproof dari brand terpercaya.</p>
-          <div class="prod-footer">
-            <span class="prod-price">Harga Grosir</span>
-            <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20ingin%20konsultasi%20pemilihan%20*Cat%20Tembok%20%26%20Eksterior*%20yang%20tepat.%0A%0AKebutuhan%20saya%3A%0A-%20Jenis%20%3A%20Interior%20%2F%20Eksterior%0A-%20Warna%20yang%20diinginkan%20%3A%20......%0A-%20Luas%20bidang%20%3A%20......%20m%C2%B2%0A%0AMohon%20rekomendasikan%20produk%20dan%20harganya.%20Terima%20kasih!" class="prod-btn" target="_blank" rel="noopener">Tanya Harga</a>
+          <div class="x-pfoot">
+            <span class="x-pprice">Nego Langsung</span>
+            <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20mau%20tanya%20harga%20Cat" class="x-pbtn" target="_blank" rel="noopener">Tanya Harga</a>
           </div>
         </div>
       </div>
 
-      <!-- Pipa Sanitasi -->
-      <div class="prod-card reveal-item" data-cat="sanitasi">
-        <div class="prod-img-wrap">
+      <div class="x-pcard x-reveal" data-cat="sanitasi">
+        <div class="x-pimg">
           <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=600&q=80" alt="Pipa PVC sanitasi" loading="lazy">
         </div>
-        <div class="prod-body">
-          <div class="prod-cat-tag">Sanitasi</div>
-          <h3>Pipa & Sanitasi</h3>
+        <div class="x-pbody">
+          <span class="x-pcat">Sanitasi</span>
+          <h3>Pipa &amp; Sanitasi</h3>
           <p>Pipa PVC, HDPE, kran, fitting, dan semua aksesoris saluran air lengkap.</p>
-          <div class="prod-footer">
-            <span class="prod-price">Harga Grosir</span>
-            <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20membutuhkan%20*Pipa%20%26%20Material%20Sanitasi*%20untuk%20proyek%20saya.%0A%0AKebutuhan%20saya%3A%0A-%20Jenis%20pipa%20%3A%20PVC%20%2F%20HDPE%0A-%20Diameter%20%3A%20......%20inch%0A-%20Panjang%20total%20%3A%20......%20meter%0A-%20Aksesoris%20tambahan%20%3A%20......%0A%0AMohon%20infokan%20harga%20dan%20stok%20yang%20tersedia.%20Terima%20kasih!" class="prod-btn" target="_blank" rel="noopener">Tanya Harga</a>
+          <div class="x-pfoot">
+            <span class="x-pprice">Harga Grosir</span>
+            <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20mau%20tanya%20harga%20Pipa" class="x-pbtn" target="_blank" rel="noopener">Tanya Harga</a>
           </div>
         </div>
       </div>
 
-      <!-- Alat Bangunan -->
-      <div class="prod-card reveal-item" data-cat="alat">
-        <div class="prod-img-wrap">
+      <div class="x-pcard x-reveal" data-cat="alat">
+        <div class="x-pimg">
           <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=600&q=80" alt="Alat bangunan lengkap" loading="lazy">
-          <div class="prod-badge-tag">Lengkap</div>
+          <span class="x-pbadge">Lengkap</span>
         </div>
-        <div class="prod-body">
-          <div class="prod-cat-tag">Alat</div>
-          <h3>Alat & Perkakas</h3>
+        <div class="x-pbody">
+          <span class="x-pcat">Alat</span>
+          <h3>Alat &amp; Perkakas</h3>
           <p>Bor, gerinda, palu, gergaji, waterpass, dan ratusan perkakas bangunan lainnya.</p>
-          <div class="prod-footer">
-            <span class="prod-price">Harga Bersaing</span>
-            <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20ingin%20menanyakan%20ketersediaan%20*Alat%20%26%20Perkakas%20Bangunan*.%0A%0AAlat%20yang%20saya%20butuhkan%3A%0A-%20Jenis%20alat%20%3A%20......%0A-%20Merek%20%3A%20......%20(jika%20ada%20preferensi)%0A-%20Jumlah%20%3A%20......%20unit%0A%0AMohon%20infokan%20harga%20dan%20spesifikasi%20lengkapnya.%20Terima%20kasih!" class="prod-btn" target="_blank" rel="noopener">Tanya Harga</a>
+          <div class="x-pfoot">
+            <span class="x-pprice">Harga Bersaing</span>
+            <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20mau%20tanya%20harga%20Alat%20Bangunan" class="x-pbtn" target="_blank" rel="noopener">Tanya Harga</a>
           </div>
         </div>
       </div>
 
-      <!-- Kayu -->
-      <div class="prod-card reveal-item" data-cat="struktur">
-        <div class="prod-img-wrap">
+      <div class="x-pcard x-reveal" data-cat="struktur">
+        <div class="x-pimg">
           <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=600&q=80" alt="Kayu konstruksi" loading="lazy">
         </div>
-        <div class="prod-body">
-          <div class="prod-cat-tag">Struktur</div>
-          <h3>Kayu & Baja Ringan</h3>
+        <div class="x-pbody">
+          <span class="x-pcat">Struktur</span>
+          <h3>Kayu &amp; Baja Ringan</h3>
           <p>Kayu usuk, reng, balok, papan, serta baja ringan untuk rangka atap.</p>
-          <div class="prod-footer">
-            <span class="prod-price">Harga Pabrik</span>
-            <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20membutuhkan%20*Kayu%20%26%20Baja%20Ringan*%20untuk%20proyek%20saya.%0A%0AKebutuhan%20saya%3A%0A-%20Jenis%20%3A%20Kayu%20%2F%20Baja%20Ringan%0A-%20Ukuran%20%3A%20......%0A-%20Panjang%20%2F%20Volume%20%3A%20......%0A-%20Luas%20atap%20%2F%20area%20%3A%20......%20m%C2%B2%0A%0AMohon%20bantu%20perhitungan%20kebutuhan%20dan%20harganya.%20Terima%20kasih!" class="prod-btn" target="_blank" rel="noopener">Tanya Harga</a>
+          <div class="x-pfoot">
+            <span class="x-pprice">Harga Pabrik</span>
+            <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20mau%20tanya%20harga%20Kayu" class="x-pbtn" target="_blank" rel="noopener">Tanya Harga</a>
           </div>
         </div>
       </div>
 
-      <!-- Genteng/Atap -->
-      <div class="prod-card reveal-item reveal-delay" data-cat="struktur">
-        <div class="prod-img-wrap">
-          <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=600&q=80" alt="Material atap genteng" loading="lazy">
-        </div>
-        <div class="prod-body">
-          <div class="prod-cat-tag">Struktur</div>
-          <h3>Atap & Genteng</h3>
-          <p>Genteng keramik, metal, beton, dan spandek berbagai ukuran dan warna.</p>
-          <div class="prod-footer">
-            <span class="prod-price">Nego Langsung</span>
-            <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20membutuhkan%20*Atap%20%26%20Genteng*%20untuk%20proyek%20saya.%0A%0AKebutuhan%20saya%3A%0A-%20Jenis%20atap%20%3A%20Genteng%20Keramik%20%2F%20Metal%20%2F%20Spandek%0A-%20Warna%2Fmodel%20%3A%20......%0A-%20Luas%20atap%20%3A%20......%20m%C2%B2%0A%0AMohon%20kirimkan%20katalog%20pilihan%20dan%20estimasi%20harga%20terbaiknya.%20Terima%20kasih!" class="prod-btn" target="_blank" rel="noopener">Tanya Harga</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Closet/Sanitasi -->
-      <div class="prod-card reveal-item reveal-delay2" data-cat="sanitasi">
-        <div class="prod-img-wrap">
+      <div class="x-pcard x-reveal" data-cat="sanitasi">
+        <div class="x-pimg">
           <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=600&q=80" alt="Kloset kamar mandi" loading="lazy">
         </div>
-        <div class="prod-body">
-          <div class="prod-cat-tag">Sanitasi</div>
-          <h3>Closet & Kamar Mandi</h3>
+        <div class="x-pbody">
+          <span class="x-pcat">Sanitasi</span>
+          <h3>Closet &amp; Kamar Mandi</h3>
           <p>Closet duduk, jongkok, wastafel, shower, bathtub, dan aksesoris kamar mandi.</p>
-          <div class="prod-footer">
-            <span class="prod-price">Pilihan Lengkap</span>
-            <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20tertarik%20dengan%20produk%20*Closet%20%26%20Perlengkapan%20Kamar%20Mandi*.%0A%0AKebutuhan%20saya%3A%0A-%20Jenis%20%3A%20Closet%20Duduk%20%2F%20Jongkok%0A-%20Merek%20%3A%20......%20(jika%20ada%20preferensi)%0A-%20Jumlah%20kamar%20mandi%20%3A%20......%0A-%20Budget%20yang%20disiapkan%20%3A%20......%0A%0AMohon%20bantu%20rekomendasikan%20yang%20terbaik.%20Terima%20kasih!" class="prod-btn" target="_blank" rel="noopener">Tanya Harga</a>
+          <div class="x-pfoot">
+            <span class="x-pprice">Pilihan Lengkap</span>
+            <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20mau%20tanya%20harga%20Closet" class="x-pbtn" target="_blank" rel="noopener">Tanya Harga</a>
           </div>
         </div>
       </div>
     </div>
 
-    <div class="prod-cta reveal-item">
+    <div class="x-pcta x-reveal">
       <p>Tidak menemukan yang Anda cari? <strong>Konsultasikan langsung dengan tim kami!</strong></p>
-      <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20sedang%20mencari%20material%20bangunan%20yang%20belum%20saya%20temukan%20di%20website%20Anda.%0A%0AMaterial%20yang%20saya%20butuhkan%3A%0A-%20Nama%20material%20%3A%20......%0A-%20Spesifikasi%20%3A%20......%0A-%20Jumlah%20%3A%20......%0A%0AApakah%20Anda%20menyediakan%20atau%20bisa%20membantu%20mencarinya%3F%20Terima%20kasih!" class="btn-primary" target="_blank" rel="noopener">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
+      <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20mau%20tanya%20tentang%20produk%20material%20bangunan" class="x-btn-primary" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
         Chat WhatsApp Sekarang
       </a>
     </div>
   </div>
 </section>
 
-<!-- ======= KEUNGGULAN SECTION ======= -->
-<section class="section section-dark" id="keunggulan">
-  <div class="container">
-    <div class="section-head reveal-item">
-      <div class="section-tag light">Mengapa Pilih Kami</div>
-      <h2 class="section-title light">Keunggulan yang Membuat<br><span class="accent">Anda Percaya</span></h2>
+<!-- ═══════════════ KEUNGGULAN ═══════════════ -->
+<section class="x-sec x-sec-dark" id="keunggulan">
+  <div class="x-wrap">
+    <div class="x-sec-head x-reveal">
+      <div class="x-sec-tag x-tag-light">Mengapa Pilih Kami</div>
+      <h2 class="x-sec-h2 x-h2-light">Keunggulan yang Membuat<br><em>Anda Percaya</em></h2>
     </div>
-    <div class="feat-grid">
-      <div class="feat-card reveal-item">
-        <div class="feat-icon">🏆</div>
-        <h3>Produk Original & Bergaransi</h3>
+    <div class="x-fgrid">
+      <div class="x-fcard x-reveal">
+        <div class="x-fcard-num">01</div>
+        <div class="x-fcard-ico">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <h3>Produk Original &amp; Bergaransi</h3>
         <p>Semua produk kami original dari distributor resmi, bergaransi dan berstandar SNI.</p>
       </div>
-      <div class="feat-card reveal-item reveal-delay">
-        <div class="feat-icon">💰</div>
-        <h3>Harga Termurah & Transparan</h3>
+      <div class="x-fcard x-reveal">
+        <div class="x-fcard-num">02</div>
+        <div class="x-fcard-ico">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+        </div>
+        <h3>Harga Termurah &amp; Transparan</h3>
         <p>Kami menjamin harga terbaik dengan transparansi penuh. Boleh negosiasi untuk pembelian besar.</p>
       </div>
-      <div class="feat-card reveal-item reveal-delay2">
-        <div class="feat-icon">🚚</div>
-        <h3>Pengiriman Cepat & Aman</h3>
+      <div class="x-fcard x-reveal">
+        <div class="x-fcard-num">03</div>
+        <div class="x-fcard-ico">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16,8 20,8 23,11 23,16 16,16 16,8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        </div>
+        <h3>Pengiriman Cepat &amp; Aman</h3>
         <p>Armada pengiriman sendiri, tepat waktu, dan barang sampai dalam kondisi sempurna.</p>
       </div>
-      <div class="feat-card reveal-item">
-        <div class="feat-icon">👷</div>
+      <div class="x-fcard x-reveal">
+        <div class="x-fcard-num">04</div>
+        <div class="x-fcard-ico">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
         <h3>Konsultasi dengan Ahli</h3>
         <p>Tim kami siap membantu memilih material yang tepat sesuai anggaran dan kebutuhan proyek.</p>
       </div>
-      <div class="feat-card reveal-item reveal-delay">
-        <div class="feat-icon">📦</div>
+      <div class="x-fcard x-reveal">
+        <div class="x-fcard-num">05</div>
+        <div class="x-fcard-ico">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 001 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+        </div>
         <h3>Stok Selalu Ready</h3>
         <p>Gudang besar dengan stok yang selalu tersedia — tidak perlu khawatir kehabisan barang.</p>
       </div>
-      <div class="feat-card reveal-item reveal-delay2">
-        <div class="feat-icon">🔄</div>
-        <h3>Retur & Garansi Mudah</h3>
+      <div class="x-fcard x-reveal">
+        <div class="x-fcard-num">06</div>
+        <div class="x-fcard-ico">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="1,4 1,10 7,10"/><path d="M3.51 15a9 9 0 102.13-9.36L1 10"/></svg>
+        </div>
+        <h3>Retur &amp; Garansi Mudah</h3>
         <p>Kebijakan retur yang jelas dan proses garansi yang tidak menyulitkan pelanggan kami.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ======= LAYANAN SECTION ======= -->
-<section class="section" id="layanan">
-  <div class="container">
-    <div class="section-head reveal-item">
-      <div class="section-tag">Layanan Kami</div>
-      <h2 class="section-title">Lebih dari Sekadar<br><span class="accent">Jual Material</span></h2>
-      <p class="section-desc">Kami hadir sebagai mitra terpercaya dalam setiap tahapan proyek bangunan Anda.</p>
+<!-- ═══════════════ LAYANAN ═══════════════ -->
+<section class="x-sec" id="layanan">
+  <div class="x-wrap">
+    <div class="x-sec-head x-reveal">
+      <div class="x-sec-tag">Layanan Kami</div>
+      <h2 class="x-sec-h2">Lebih dari Sekadar<br><em>Jual Material</em></h2>
+      <p class="x-sec-desc">Kami hadir sebagai mitra terpercaya dalam setiap tahapan proyek bangunan Anda.</p>
     </div>
-    <div class="layanan-grid">
-      <div class="layanan-card reveal-left">
+    <div class="x-lgrid">
+      <div class="x-lcard x-reveal">
         <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80" alt="Konsultasi material bangunan" loading="lazy">
-        <div class="layanan-overlay">
-          <div class="layanan-icon">💬</div>
+        <div class="x-loverlay">
+          <div class="x-lic">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          </div>
           <h3>Konsultasi Material</h3>
-          <p>Tim berpengalaman siap membantu Anda menghitung kebutuhan dan memilih material terbaik sesuai anggaran proyek.</p>
-          <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20ingin%20menggunakan%20layanan%20*Konsultasi%20Material%20Bangunan*.%0A%0AProyek%20yang%20sedang%20saya%20rencanakan%3A%0A-%20Jenis%20proyek%20%3A%20Rumah%20baru%20%2F%20Renovasi%20%2F%20Lainnya%0A-%20Ukuran%20bangunan%20%3A%20......%20m%C2%B2%0A-%20Budget%20yang%20disiapkan%20%3A%20Rp%20......%0A-%20Timeline%20mulai%20%3A%20......%0A%0AMohon%20bantu%20saya%20merencanakan%20kebutuhan%20material%20dengan%20tepat.%20Terima%20kasih!" class="layanan-btn" target="_blank" rel="noopener">Konsultasi Sekarang →</a>
+          <p>Tim berpengalaman siap membantu Anda menghitung kebutuhan dan memilih material terbaik.</p>
+          <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20butuh%20konsultasi%20material%20bangunan" class="x-lbtn" target="_blank" rel="noopener">Konsultasi Sekarang →</a>
         </div>
       </div>
-      <div class="layanan-card reveal-item">
+      <div class="x-lcard x-reveal">
         <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80" alt="Pengiriman material ke lokasi" loading="lazy">
-        <div class="layanan-overlay">
-          <div class="layanan-icon">🚛</div>
+        <div class="x-loverlay">
+          <div class="x-lic">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="3" width="15" height="13"/><polygon points="16,8 20,8 23,11 23,16 16,16 16,8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
           <h3>Pengiriman ke Lokasi</h3>
-          <p>Layanan antar langsung ke lokasi proyek dengan armada truk yang memadai, tepat waktu dan aman.</p>
-          <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20ingin%20mengetahui%20lebih%20lanjut%20mengenai%20layanan%20*Pengiriman%20Material%20ke%20Lokasi*.%0A%0ADetail%20pengiriman%20yang%20saya%20butuhkan%3A%0A-%20Alamat%20tujuan%20%3A%20......%0A-%20Jenis%20material%20%3A%20......%0A-%20Estimasi%20volume%20%2F%20berat%20%3A%20......%0A-%20Tanggal%20pengiriman%20yang%20diinginkan%20%3A%20......%0A%0AMohon%20informasikan%20biaya%20dan%20jadwal%20pengiriman.%20Terima%20kasih!" class="layanan-btn" target="_blank" rel="noopener">Info Pengiriman →</a>
+          <p>Layanan antar langsung ke lokasi proyek dengan armada truk yang memadai dan aman.</p>
+          <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20mau%20tanya%20layanan%20pengiriman" class="x-lbtn" target="_blank" rel="noopener">Info Pengiriman →</a>
         </div>
       </div>
-      <div class="layanan-card reveal-right">
+      <div class="x-lcard x-reveal">
         <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80" alt="Tukang bangunan profesional" loading="lazy">
-        <div class="layanan-overlay">
-          <div class="layanan-icon">🔨</div>
+        <div class="x-loverlay">
+          <div class="x-lic">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+          </div>
           <h3>Rekomendasi Tukang</h3>
-          <p>Kami punya jaringan tukang bangunan profesional berpengalaman yang siap mengerjakan proyek Anda.</p>
-          <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20membutuhkan%20*Rekomendasi%20Tukang%20Bangunan%20Profesional*%20untuk%20proyek%20saya.%0A%0ADetail%20pekerjaan%3A%0A-%20Jenis%20pekerjaan%20%3A%20Bangun%20baru%20%2F%20Renovasi%20%2F%20Finishing%0A-%20Lokasi%20proyek%20%3A%20......%0A-%20Luas%20%3A%20......%20m%C2%B2%0A-%20Timeline%20pengerjaan%20%3A%20......%0A%0AMohon%20rekomendasikan%20tukang%20terpercaya.%20Terima%20kasih!" class="layanan-btn" target="_blank" rel="noopener">Cari Tukang →</a>
+          <p>Kami punya jaringan tukang bangunan profesional yang siap dikerjakan untuk proyek Anda.</p>
+          <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20butuh%20rekomendasi%20tukang%20bangunan" class="x-lbtn" target="_blank" rel="noopener">Cari Tukang →</a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ======= HOW TO ORDER ======= -->
-<section class="section section-orange">
-  <div class="container">
-    <div class="section-head reveal-item">
-      <div class="section-tag light">Cara Pemesanan</div>
-      <h2 class="section-title light">Pesan Material<br><span>Semudah 4 Langkah</span></h2>
+<!-- ═══════════════ HOW TO ORDER ═══════════════ -->
+<section class="x-sec x-sec-amber" id="cara-pesan">
+  <div class="x-wrap">
+    <div class="x-sec-head x-reveal">
+      <div class="x-sec-tag x-tag-light">Cara Pemesanan</div>
+      <h2 class="x-sec-h2 x-h2-light">Pesan Material<br><em>Semudah 4 Langkah</em></h2>
     </div>
-    <div class="steps-grid">
-      <div class="step-card reveal-scale">
-        <div class="step-num">01</div>
-        <div class="step-icon">💬</div>
+    <div class="x-steps">
+      <div class="x-step x-reveal">
+        <div class="x-step-n">01</div>
+        <div class="x-step-ico">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        </div>
         <h3>Chat WhatsApp</h3>
         <p>Hubungi kami via WhatsApp, ceritakan kebutuhan material dan lokasi proyek Anda.</p>
       </div>
-      <div class="step-arrow">→</div>
-      <div class="step-card reveal-scale" style="transition-delay:0.1s">
-        <div class="step-num">02</div>
-        <div class="step-icon">📋</div>
-        <h3>Konsultasi & RAB</h3>
+      <div class="x-step-arr">→</div>
+      <div class="x-step x-reveal">
+        <div class="x-step-n">02</div>
+        <div class="x-step-ico">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10,9 9,9 8,9"/></svg>
+        </div>
+        <h3>Konsultasi &amp; RAB</h3>
         <p>Tim kami bantu hitung kebutuhan material dan buatkan Rencana Anggaran Biaya.</p>
       </div>
-      <div class="step-arrow">→</div>
-      <div class="step-card reveal-scale" style="transition-delay:0.2s">
-        <div class="step-num">03</div>
-        <div class="step-icon">💳</div>
+      <div class="x-step-arr">→</div>
+      <div class="x-step x-reveal">
+        <div class="x-step-n">03</div>
+        <div class="x-step-ico">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+        </div>
         <h3>Konfirmasi Pesanan</h3>
         <p>Setujui penawaran, lakukan pembayaran, dan kami proses pesanan Anda segera.</p>
       </div>
-      <div class="step-arrow">→</div>
-      <div class="step-card reveal-scale" style="transition-delay:0.3s">
-        <div class="step-num">04</div>
-        <div class="step-icon">🚚</div>
+      <div class="x-step-arr">→</div>
+      <div class="x-step x-reveal">
+        <div class="x-step-n">04</div>
+        <div class="x-step-ico">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16,8 20,8 23,11 23,16 16,16 16,8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        </div>
         <h3>Pengiriman Langsung</h3>
         <p>Material dikirim langsung ke lokasi proyek Anda, tepat waktu dan kondisi sempurna.</p>
       </div>
     </div>
-    <div style="text-align:center;margin-top:3rem;" class="reveal-item">
-      <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20ingin%20mulai%20memesan%20material%20bangunan.%0A%0AProyek%20saya%3A%0A-%20Jenis%20%3A%20......%0A-%20Lokasi%20%3A%20......%0A-%20Material%20yang%20dibutuhkan%20%3A%20......%0A-%20Target%20mulai%20%3A%20......%0A%0AMohon%20bantu%20saya%20untuk%20memulai%20proses%20pemesanan.%20Terima%20kasih!" class="btn-white" target="_blank" rel="noopener">
-        Mulai Pesan Sekarang →
-      </a>
+    <div class="x-steps-cta x-reveal">
+      <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20mau%20pesan%20material%20bangunan" class="x-btn-white" target="_blank" rel="noopener">Mulai Pesan Sekarang →</a>
     </div>
   </div>
 </section>
 
-<!-- ======= TESTIMONI ======= -->
-<section class="section" id="testimoni">
-  <div class="container">
-    <div class="section-head reveal-item">
-      <div class="section-tag">Testimoni Pelanggan</div>
-      <h2 class="section-title">Apa Kata Mereka<br><span class="accent">Tentang Kami</span></h2>
+<!-- ═══════════════ TESTIMONI ═══════════════ -->
+<section class="x-sec" id="testimoni">
+  <div class="x-wrap">
+    <div class="x-sec-head x-reveal">
+      <div class="x-sec-tag">Testimoni Pelanggan</div>
+      <h2 class="x-sec-h2">Apa Kata Mereka<br><em>Tentang Kami</em></h2>
     </div>
-    <div class="swiper testiSwiper reveal-item">
+    <div class="swiper x-tswiper x-reveal">
       <div class="swiper-wrapper">
         <div class="swiper-slide">
-          <div class="testi-card">
-            <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <div class="x-tcard">
+            <div class="x-tstars">★★★★★</div>
             <p>"Tokonya lengkap banget, harga bersaing. Yang paling saya suka adalah tim konsultasinya sangat helpful dalam membantu saya memilih bahan yang sesuai budget renovasi rumah saya."</p>
-            <div class="testi-author">
-              <div class="testi-avatar">BP</div>
-              <div>
-                <strong>Budi Prasetyo</strong>
-                <span>Kontraktor Bangunan, Jakarta</span>
-              </div>
+            <div class="x-tauthor">
+              <div class="x-tavatar">BP</div>
+              <div><strong>Budi Prasetyo</strong><span>Kontraktor Bangunan, Jakarta</span></div>
             </div>
           </div>
         </div>
         <div class="swiper-slide">
-          <div class="testi-card">
-            <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <div class="x-tcard">
+            <div class="x-tstars">★★★★★</div>
             <p>"Pengiriman cepat, barang sampai dalam kondisi bagus dan sesuai pesanan. Saya sudah langganan beli material di sini untuk beberapa proyek dan selalu memuaskan!"</p>
-            <div class="testi-author">
-              <div class="testi-avatar">SR</div>
-              <div>
-                <strong>Siti Rahma</strong>
-                <span>Developer Perumahan, Bekasi</span>
-              </div>
+            <div class="x-tauthor">
+              <div class="x-tavatar">SR</div>
+              <div><strong>Siti Rahma</strong><span>Developer Perumahan, Bekasi</span></div>
             </div>
           </div>
         </div>
         <div class="swiper-slide">
-          <div class="testi-card">
-            <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <div class="x-tcard">
+            <div class="x-tstars">★★★★★</div>
             <p>"Harganya lebih murah dari toko lain yang saya bandingkan. Kualitas produknya original semua. Staf di sini ramah dan sabar melayani. Recommended banget untuk proyek besar!"</p>
-            <div class="testi-author">
-              <div class="testi-avatar">AW</div>
-              <div>
-                <strong>Ahmad Wijaya</strong>
-                <span>Pemilik Toko, Tangerang</span>
-              </div>
+            <div class="x-tauthor">
+              <div class="x-tavatar">AW</div>
+              <div><strong>Ahmad Wijaya</strong><span>Pemilik Toko, Tangerang</span></div>
             </div>
           </div>
         </div>
         <div class="swiper-slide">
-          <div class="testi-card">
-            <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <div class="x-tcard">
+            <div class="x-tstars">★★★★★</div>
             <p>"Renovasi dapur dan kamar mandi saya jadi lebih mudah karena bisa konsultasi dulu di sini. Mereka bantu pilih keramik, kran, dan semua material yang cocok. Hasil akhirnya keren!"</p>
-            <div class="testi-author">
-              <div class="testi-avatar">DL</div>
-              <div>
-                <strong>Dewi Lestari</strong>
-                <span>Ibu Rumah Tangga, Depok</span>
-              </div>
+            <div class="x-tauthor">
+              <div class="x-tavatar">DL</div>
+              <div><strong>Dewi Lestari</strong><span>Ibu Rumah Tangga, Depok</span></div>
             </div>
           </div>
         </div>
         <div class="swiper-slide">
-          <div class="testi-card">
-            <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <div class="x-tcard">
+            <div class="x-tstars">★★★★★</div>
             <p>"Pelayanan WhatsApp-nya responsif 24 jam. Chat malam pun dibalas. Barang datang sesuai jadwal. Ini adalah toko material bangunan terbaik yang pernah saya pakai!"</p>
-            <div class="testi-author">
-              <div class="testi-avatar">RH</div>
-              <div>
-                <strong>Rudi Hartono</strong>
-                <span>Mandor Bangunan, Bogor</span>
-              </div>
+            <div class="x-tauthor">
+              <div class="x-tavatar">RH</div>
+              <div><strong>Rudi Hartono</strong><span>Mandor Bangunan, Bogor</span></div>
             </div>
           </div>
         </div>
@@ -985,142 +615,113 @@
   </div>
 </section>
 
-<!-- ======= BRAND LOGOS ======= -->
-<section class="brands-section">
-  <div class="container">
-    <div class="brands-head reveal-item">
-      <p>Kami menjual produk dari brand-brand terpercaya:</p>
-    </div>
-    <div class="brands-logos reveal-item">
-      <div class="brand-logo">Holcim</div>
-      <div class="brand-logo">Tiga Roda</div>
-      <div class="brand-logo">Wika</div>
-      <div class="brand-logo">Dulux</div>
-      <div class="brand-logo">Nippon Paint</div>
-      <div class="brand-logo">KIA Keramik</div>
-      <div class="brand-logo">Roman</div>
-      <div class="brand-logo">Rucika</div>
+<!-- ═══════════════ BRANDS ═══════════════ -->
+<section class="x-brands">
+  <div class="x-wrap">
+    <p class="x-brands-label x-reveal">Brand Terpercaya yang Kami Jual</p>
+    <div class="x-brands-row x-reveal">
+      <span>Holcim</span><span>Tiga Roda</span><span>Wika</span><span>Dulux</span>
+      <span>Nippon Paint</span><span>KIA Keramik</span><span>Roman</span><span>Rucika</span>
     </div>
   </div>
 </section>
 
-<!-- ======= FAQ SECTION ======= -->
-<section class="section section-light" id="faq">
-  <div class="container">
-    <div class="section-head reveal-item">
-      <div class="section-tag">FAQ</div>
-      <h2 class="section-title">Pertanyaan yang<br><span class="accent">Sering Ditanyakan</span></h2>
+<!-- ═══════════════ FAQ ═══════════════ -->
+<section class="x-sec" id="faq">
+  <div class="x-wrap">
+    <div class="x-sec-head x-reveal">
+      <div class="x-sec-tag">FAQ</div>
+      <h2 class="x-sec-h2">Pertanyaan yang<br><em>Sering Ditanyakan</em></h2>
     </div>
-    <div class="faq-list">
-      <div class="faq-item reveal-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
+    <div class="x-faq-list">
+      <div class="x-faq-item x-reveal">
+        <button class="x-faq-q" onclick="xToggleFaq(this)">
           <span>Apakah ada layanan pengiriman ke luar kota?</span>
-          <span class="faq-arrow">▼</span>
+          <span class="x-faq-arr">+</span>
         </button>
-        <div class="faq-a">
-          <p>Ya, kami melayani pengiriman ke seluruh wilayah dengan armada yang memadai. Biaya pengiriman disesuaikan dengan jarak dan volume barang. Hubungi kami untuk info lebih lanjut.</p>
-        </div>
+        <div class="x-faq-a"><p>Ya, kami melayani pengiriman ke berbagai wilayah. Biaya pengiriman dihitung berdasarkan jarak dan volume barang. Hubungi kami via WhatsApp untuk info lebih lanjut.</p></div>
       </div>
-      <div class="faq-item reveal-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
-          <span>Apakah bisa beli dalam jumlah eceran?</span>
-          <span class="faq-arrow">▼</span>
+      <div class="x-faq-item x-reveal">
+        <button class="x-faq-q" onclick="xToggleFaq(this)">
+          <span>Apakah bisa pembelian dalam jumlah kecil / eceran?</span>
+          <span class="x-faq-arr">+</span>
         </button>
-        <div class="faq-a">
-          <p>Tentu bisa! Kami melayani pembelian eceran maupun grosir. Semakin banyak pembelian, semakin besar diskon yang bisa Anda dapatkan.</p>
-        </div>
+        <div class="x-faq-a"><p>Tentu! Kami melayani pembelian eceran maupun grosir. Tidak ada minimum pembelian. Untuk pembelian dalam jumlah besar, kami siap berikan harga spesial.</p></div>
       </div>
-      <div class="faq-item reveal-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
-          <span>Bagaimana cara menghitung kebutuhan material bangunan?</span>
-          <span class="faq-arrow">▼</span>
+      <div class="x-faq-item x-reveal">
+        <button class="x-faq-q" onclick="xToggleFaq(this)">
+          <span>Berapa lama waktu pengiriman setelah konfirmasi order?</span>
+          <span class="x-faq-arr">+</span>
         </button>
-        <div class="faq-a">
-          <p>Tim konsultan kami siap membantu menghitung kebutuhan material berdasarkan luas bangunan dan jenis pekerjaan. Cukup chat WhatsApp kami dan ceritakan detail proyeknya!</p>
-        </div>
+        <div class="x-faq-a"><p>Untuk area terdekat, pengiriman bisa dilakukan di hari yang sama atau keesokan harinya. Untuk area luar kota, biasanya 1–3 hari kerja tergantung lokasi.</p></div>
       </div>
-      <div class="faq-item reveal-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
-          <span>Apakah produk yang dijual original dan bergaransi?</span>
-          <span class="faq-arrow">▼</span>
+      <div class="x-faq-item x-reveal">
+        <button class="x-faq-q" onclick="xToggleFaq(this)">
+          <span>Apakah ada jaminan keaslian produk?</span>
+          <span class="x-faq-arr">+</span>
         </button>
-        <div class="faq-a">
-          <p>100% produk kami original dari distributor resmi dan bergaransi. Kami tidak pernah menjual produk palsu atau KW. Semua produk memiliki sertifikat keaslian.</p>
-        </div>
+        <div class="x-faq-a"><p>Semua produk kami 100% original dan bersumber dari distributor resmi bergaransi. Kami tidak menjual produk palsu atau KW.</p></div>
       </div>
-      <div class="faq-item reveal-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
-          <span>Berapa lama proses pengiriman setelah pembayaran?</span>
-          <span class="faq-arrow">▼</span>
+      <div class="x-faq-item x-reveal">
+        <button class="x-faq-q" onclick="xToggleFaq(this)">
+          <span>Bagaimana cara menghitung kebutuhan material untuk proyek saya?</span>
+          <span class="x-faq-arr">+</span>
         </button>
-        <div class="faq-a">
-          <p>Untuk area lokal, pengiriman dilakukan dalam 1-2 hari kerja setelah pembayaran dikonfirmasi. Untuk luar kota, estimasi 3-5 hari kerja tergantung jarak.</p>
-        </div>
-      </div>
-      <div class="faq-item reveal-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
-          <span>Apakah ada fasilitas kredit atau cicilan?</span>
-          <span class="faq-arrow">▼</span>
-        </button>
-        <div class="faq-a">
-          <p>Ya, untuk pelanggan tetap kami menyediakan fasilitas kredit dengan syarat tertentu. Untuk proyek besar juga bisa diatur pembayaran bertahap. Hubungi kami untuk diskusi lebih lanjut.</p>
-        </div>
+        <div class="x-faq-a"><p>Tim ahli kami siap membantu menghitung RAB (Rencana Anggaran Biaya) secara gratis. Cukup ceritakan detail proyek Anda melalui WhatsApp dan kami akan bantu hitung semua kebutuhannya.</p></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ======= CTA FINAL SECTION ======= -->
-<section class="cta-section">
-  <div class="cta-bg"></div>
-  <div class="container cta-content">
-    <div class="cta-inner reveal-item">
-      <div class="cta-tag">Mulai Proyek Anda</div>
-      <h2>Siap Membangun?<br>Kami Siap Membantu!</h2>
-      <p>Dapatkan konsultasi GRATIS dan penawaran harga terbaik untuk kebutuhan material bangunan Anda sekarang juga.</p>
-      <div class="cta-actions">
-        <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%20%F0%9F%8F%97%EF%B8%8F%0A%0ASaya%20tertarik%20dengan%20layanan%20dan%20produk%20Anda%20dan%20ingin%20berkonsultasi%20lebih%20lanjut.%0A%0AProyek%20saya%3A%0A-%20Jenis%20bangunan%20%3A%20......%0A-%20Lokasi%20%3A%20......%0A-%20Kebutuhan%20utama%20%3A%20......%0A-%20Estimasi%20budget%20%3A%20Rp%20......%0A%0AMohon%20bantu%20saya%20mendapatkan%20penawaran%20terbaik%20dan%20rekomendasi%20material%20yang%20tepat.%0ATerima%20kasih%20banyak!" class="btn-primary btn-lg" target="_blank" rel="noopener">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
-          Chat WhatsApp Sekarang
-        </a>
-        <div class="cta-info">
-          <span>📞 0895-6357-54671</span>
-          <span>⏰ Senin – Minggu, 07.00 – 20.00</span>
-        </div>
+<!-- ═══════════════ CTA ═══════════════ -->
+<section class="x-cta-sec">
+  <div class="x-cta-bg"></div>
+  <div class="x-wrap x-cta-inner x-reveal">
+    <div class="x-cta-tag">Mulai Proyek Anda</div>
+    <h2 class="x-cta-h2">Siap Membangun?<br>Kami Siap Membantu!</h2>
+    <p>Dapatkan konsultasi GRATIS dan penawaran harga terbaik untuk kebutuhan material bangunan Anda sekarang juga.</p>
+    <div class="x-cta-actions">
+      <a href="https://wa.me/6289563575467?text=Halo%2C%20saya%20ingin%20konsultasi%20dan%20mendapatkan%20penawaran%20material%20bangunan" class="x-btn-primary x-btn-lg" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
+        Chat WhatsApp Sekarang
+      </a>
+      <div class="x-cta-info">
+        <span>📞 0895-6357-5467</span>
+        <span>⏰ Senin – Minggu, 07.00 – 20.00</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ======= FOOTER ======= -->
-<footer class="footer">
-  <div class="container footer-inner">
-    <div class="footer-brand">
-      <div class="footer-logo">
-        <span class="logo-icon">🏗️</span>
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="x-footer">
+  <div class="x-wrap x-footer-inner">
+    <div class="x-footer-brand">
+      <div class="x-footer-logo">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect x="2" y="18" width="6" height="12" rx="1" fill="var(--amber)"/><rect x="10" y="12" width="6" height="18" rx="1" fill="var(--amber)" opacity=".75"/><rect x="18" y="6" width="6" height="24" rx="1" fill="var(--amber)" opacity=".5"/></svg>
         <div>
-          <span class="logo-main">TOKO MATERIAL</span>
-          <span class="logo-sub">Bangunan Terlengkap</span>
+          <span class="x-brand-main">TOKO MATERIAL</span>
+          <span class="x-brand-sub">Bangunan Terlengkap</span>
         </div>
       </div>
       <p>Menyediakan material bangunan berkualitas dengan harga terbaik. Kepercayaan Anda adalah prioritas utama kami.</p>
-      <a href="https://wa.me/6289563575467?text=Halo%20Toko%20Material%2C%20saya%20ingin%20konsultasi%20material%20bangunan%20%F0%9F%8F%97%EF%B8%8F" class="footer-wa" target="_blank" rel="noopener">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
-        0895-6357-54671
+      <a href="https://wa.me/6289563575467" class="x-footer-wa" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.099 1.514 5.831L0 24l6.332-1.484A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.012-1.371l-.36-.214-3.759.881.918-3.661-.234-.376A9.784 9.784 0 012.182 12C2.182 6.578 6.578 2.182 12 2.182c5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
+        0895-6357-5467
       </a>
     </div>
-    <div class="footer-links">
+    <div class="x-footer-col">
       <h4>Produk</h4>
       <ul>
-        <li><a href="#produk">Semen & Bata</a></li>
-        <li><a href="#produk">Besi & Baja</a></li>
-        <li><a href="#produk">Keramik & Granit</a></li>
-        <li><a href="#produk">Cat & Finishing</a></li>
-        <li><a href="#produk">Pipa & Sanitasi</a></li>
+        <li><a href="#produk">Semen &amp; Bata</a></li>
+        <li><a href="#produk">Besi &amp; Baja</a></li>
+        <li><a href="#produk">Keramik &amp; Granit</a></li>
+        <li><a href="#produk">Cat &amp; Finishing</a></li>
+        <li><a href="#produk">Pipa &amp; Sanitasi</a></li>
         <li><a href="#produk">Alat Bangunan</a></li>
       </ul>
     </div>
-    <div class="footer-links">
+    <div class="x-footer-col">
       <h4>Layanan</h4>
       <ul>
         <li><a href="#layanan">Konsultasi Material</a></li>
@@ -1129,333 +730,70 @@
         <li><a href="#faq">FAQ</a></li>
       </ul>
     </div>
-    <div class="footer-contact">
+    <div class="x-footer-col">
       <h4>Hubungi Kami</h4>
-      <div class="contact-items">
-        <div class="contact-item">
-          <span>📱</span>
-          <span>0895-6357-54671</span>
-        </div>
-        <div class="contact-item">
-          <span>⏰</span>
-          <span>Senin – Minggu<br>07.00 – 20.00 WIB</span>
-        </div>
-        <div class="contact-item">
-          <span>📦</span>
-          <span>Stok tersedia setiap hari</span>
-        </div>
+      <div class="x-footer-contacts">
+        <div><span>📱</span><span>0895-6357-5467</span></div>
+        <div><span>⏰</span><span>Senin – Minggu<br>07.00 – 20.00 WIB</span></div>
+        <div><span>📦</span><span>Stok tersedia setiap hari</span></div>
       </div>
     </div>
   </div>
-  <div class="footer-bottom">
-    <div class="container">
-      <p>© 2025 Toko Material Bangunan. Semua hak dilindungi. | Material Berkualitas, Harga Terbaik 🏗️</p>
+  <div class="x-footer-bottom">
+    <div class="x-wrap">
+      <p>© 2025 Toko Material Bangunan. Semua hak dilindungi. Material Berkualitas, Harga Terbaik.</p>
     </div>
   </div>
 </footer>
 
-<!-- ======= SWIPER JS ======= -->
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-
 <script>
-// ── VH SAFETY ──
-(function(){
-  function setVH(){
-    document.documentElement.style.setProperty('--vh', (window.innerHeight * 0.01) + 'px');
-  }
-  setVH();
-  window.addEventListener('resize', setVH);
-  window.addEventListener('orientationchange', function(){ setTimeout(setVH, 200); });
-})();
+/* ── VH ── */
+(function(){function s(){document.documentElement.style.setProperty('--vh',(window.innerHeight*.01)+'px')}s();window.addEventListener('resize',s);window.addEventListener('orientationchange',function(){setTimeout(s,200)})})();
 
-// ── PRELOADER ──
-window.addEventListener('load', function(){
-  var pre = document.getElementById('preloader');
-  if(pre){
-    setTimeout(function(){
-      pre.classList.add('done');
-      setTimeout(function(){ pre.style.display='none'; }, 500);
-    }, 1200);
-  }
-});
+/* ── PRELOADER ── */
+window.addEventListener('load',function(){var p=document.getElementById('x-loader');if(p)setTimeout(function(){p.style.opacity='0';p.style.visibility='hidden';setTimeout(function(){p.style.display='none'},500)},1000)});
 
-// ── SCROLL PROGRESS ──
-window.addEventListener('scroll', function(){
-  var el = document.getElementById('scrollProgress');
-  if(!el) return;
-  var scrolled = window.scrollY;
-  var max = document.documentElement.scrollHeight - window.innerHeight;
-  el.style.width = (max > 0 ? (scrolled/max)*100 : 0) + '%';
-}, { passive: true });
+/* ── SCROLL PROGRESS ── */
+window.addEventListener('scroll',function(){var e=document.getElementById('x-prog');if(!e)return;var s=window.scrollY,m=document.documentElement.scrollHeight-window.innerHeight;e.style.width=(m>0?(s/m)*100:0)+'%'},{passive:true});
 
-// ── NAVBAR SCROLL ──
-window.addEventListener('scroll', function(){
-  var nav = document.getElementById('navbar');
-  if(!nav) return;
-  nav.classList.toggle('scrolled', window.scrollY > 60);
-}, { passive: true });
+/* ── NAVBAR ── */
+window.addEventListener('scroll',function(){var n=document.getElementById('x-nav');if(n)n.classList.toggle('x-nav-scrolled',window.scrollY>60)},{passive:true});
 
-// ── MOBILE MENU ──
-var hamburger = document.getElementById('hamburger');
-var mobileMenu = document.getElementById('mobileMenu');
-var mobileOverlay = document.getElementById('mobileOverlay');
-var mobileClose = document.getElementById('mobileClose');
+/* ── MOBILE MENU ── */
+var _hbg=document.getElementById('x-hamburger'),_mm=document.getElementById('x-mmenu'),_mo=document.getElementById('x-moverlay'),_mc=document.getElementById('x-mmenu-close');
+function xOpenMenu(){_mm&&_mm.classList.add('x-open');_mo&&_mo.classList.add('x-open');document.body.style.overflow='hidden'}
+function xCloseMenu(){_mm&&_mm.classList.remove('x-open');_mo&&_mo.classList.remove('x-open');document.body.style.overflow=''}
+_hbg&&_hbg.addEventListener('click',xOpenMenu);
+_mc&&_mc.addEventListener('click',xCloseMenu);
+_mo&&_mo.addEventListener('click',xCloseMenu);
+document.querySelectorAll('.x-mnav-a').forEach(function(a){a.addEventListener('click',xCloseMenu)});
 
-function openMenu(){
-  mobileMenu && mobileMenu.classList.add('open');
-  mobileOverlay && mobileOverlay.classList.add('open');
-  document.body.style.overflow = 'hidden';
-}
-function closeMenu(){
-  mobileMenu && mobileMenu.classList.remove('open');
-  mobileOverlay && mobileOverlay.classList.remove('open');
-  document.body.style.overflow = '';
-}
-hamburger && hamburger.addEventListener('click', openMenu);
-mobileClose && mobileClose.addEventListener('click', closeMenu);
-mobileOverlay && mobileOverlay.addEventListener('click', closeMenu);
+/* ── SMOOTH SCROLL ── */
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var h=this.getAttribute('href');if(h==='#')return;var t=document.querySelector(h);if(t){e.preventDefault();window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-72,behavior:'smooth'});xCloseMenu()}})});
 
-document.querySelectorAll('.mobile-nav-link').forEach(function(a){
-  a.addEventListener('click', closeMenu);
-});
+/* ── HERO SLIDESHOW ── */
+(function(){var slides=document.querySelectorAll('.x-hbg-slide'),dots=document.querySelectorAll('.x-hdot'),cur=0;
+function go(n){slides[cur].classList.remove('active');dots[cur]&&dots[cur].classList.remove('active');cur=(n+slides.length)%slides.length;slides[cur].classList.add('active');dots[cur]&&dots[cur].classList.add('active')}
+dots.forEach(function(d,i){d.addEventListener('click',function(){go(i)})});
+setInterval(function(){go(cur+1)},6000)})();
 
-// ── SMOOTH SCROLL ──
-document.querySelectorAll('a[href^="#"]').forEach(function(a){
-  a.addEventListener('click', function(e){
-    var href = this.getAttribute('href');
-    if(href === '#') return;
-    var target = document.querySelector(href);
-    if(target){
-      e.preventDefault();
-      var offset = target.getBoundingClientRect().top + window.scrollY - 72;
-      window.scrollTo({ top: offset, behavior: 'smooth' });
-      closeMenu();
-    }
-  });
-});
+/* ── STAT COUNTERS ── */
+function xCountUp(el){var t=parseInt(el.getAttribute('data-count'))||0,s=null;function r(ts){if(!s)s=ts;var p=Math.min((ts-s)/1600,1),e=1-Math.pow(1-p,3);el.textContent=Math.floor(t*e);if(p<1)requestAnimationFrame(r);else el.textContent=t}requestAnimationFrame(r)}
+setTimeout(function(){document.querySelectorAll('.x-stat-n').forEach(xCountUp)},900);
 
-// ── HERO SLIDESHOW ──
-(function(){
-  var slides = document.querySelectorAll('.hero-slide');
-  var dots = document.querySelectorAll('.hero-dot');
-  var cur = 0;
-  function goTo(n){
-    slides[cur].classList.remove('active');
-    dots[cur] && dots[cur].classList.remove('active');
-    cur = (n + slides.length) % slides.length;
-    slides[cur].classList.add('active');
-    dots[cur] && dots[cur].classList.add('active');
-  }
-  dots.forEach(function(d, i){ d.addEventListener('click', function(){ goTo(i); }); });
-  setInterval(function(){ goTo(cur + 1); }, 5000);
-})();
+/* ── PRODUCT TABS ── */
+document.querySelectorAll('.x-ptab').forEach(function(tab){tab.addEventListener('click',function(){document.querySelectorAll('.x-ptab').forEach(function(t){t.classList.remove('active')});this.classList.add('active');var c=this.getAttribute('data-cat');document.querySelectorAll('.x-pcard').forEach(function(card){if(c==='all'||card.getAttribute('data-cat')===c){card.style.display='';card.style.animation='xFadeUp .4s ease forwards'}else{card.style.display='none'}})})});
 
-// ── HERO STAT COUNTERS ──
-function animateCounter(el){
-  var target = parseInt(el.getAttribute('data-count')) || 0;
-  var start = null;
-  function step(ts){
-    if(!start) start = ts;
-    var p = Math.min((ts - start) / 1800, 1);
-    var ease = 1 - Math.pow(1 - p, 3);
-    el.textContent = Math.floor(target * ease);
-    if(p < 1) requestAnimationFrame(step);
-    else el.textContent = target;
-  }
-  requestAnimationFrame(step);
-}
-setTimeout(function(){
-  document.querySelectorAll('.hero-stats .stat-num').forEach(animateCounter);
-}, 800);
+/* ── FAQ ── */
+function xToggleFaq(btn){var item=btn.closest('.x-faq-item'),isOpen=item.classList.contains('x-open');document.querySelectorAll('.x-faq-item.x-open').forEach(function(i){i.classList.remove('x-open');i.querySelector('.x-faq-arr').textContent='+'});if(!isOpen){item.classList.add('x-open');btn.querySelector('.x-faq-arr').textContent='−'}}
 
-// ── TYPING EFFECT HERO ──
-(function(){
-  var el = document.getElementById('typingText');
-  if(!el) return;
-  var texts = [
-    'Material Bangunan Terlengkap',
-    'Harga Terbaik & Terpercaya',
-    'Antar Langsung ke Lokasi',
-    'Konsultasi Gratis 24 Jam',
-    'Stok Ready, Kualitas SNI'
-  ];
-  var ti = 0, ci = 0, deleting = false;
-  function type(){
-    var full = texts[ti];
-    if(!deleting){
-      el.textContent = full.slice(0, ci + 1);
-      ci++;
-      if(ci === full.length){
-        deleting = true;
-        setTimeout(type, 1800);
-        return;
-      }
-    } else {
-      el.textContent = full.slice(0, ci - 1);
-      ci--;
-      if(ci === 0){
-        deleting = false;
-        ti = (ti + 1) % texts.length;
-      }
-    }
-    setTimeout(type, deleting ? 45 : 70);
-  }
-  setTimeout(type, 500);
-})();
+/* ── SCROLL REVEAL ── */
+(function(){var opts={threshold:0.06,rootMargin:'0px 0px -28px 0px'};function all(){document.querySelectorAll('.x-reveal').forEach(function(e){e.classList.add('x-revealed')})}
+if('IntersectionObserver' in window){var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('x-revealed');obs.unobserve(e.target)}})},opts);document.querySelectorAll('.x-reveal').forEach(function(e){obs.observe(e)});setTimeout(all,1500)}else{all()}})();
 
-// ── PRODUCT CATEGORY TABS ──
-document.querySelectorAll('.prod-tab').forEach(function(tab){
-  tab.addEventListener('click', function(){
-    document.querySelectorAll('.prod-tab').forEach(function(t){ t.classList.remove('active'); });
-    this.classList.add('active');
-    var cat = this.getAttribute('data-cat');
-    document.querySelectorAll('.prod-card').forEach(function(card){
-      if(cat === 'all' || card.getAttribute('data-cat') === cat){
-        card.style.display = '';
-        card.style.animation = 'fadeInUp 0.4s ease forwards';
-      } else {
-        card.style.display = 'none';
-      }
-    });
-  });
-});
-
-// ── FAQ ACCORDION ──
-function toggleFaq(btn){
-  var item = btn.closest('.faq-item');
-  var isOpen = item.classList.contains('open');
-  document.querySelectorAll('.faq-item.open').forEach(function(i){
-    i.classList.remove('open');
-    i.querySelector('.faq-arrow').textContent = '▼';
-  });
-  if(!isOpen){
-    item.classList.add('open');
-    btn.querySelector('.faq-arrow').textContent = '▲';
-  }
-}
-
-// ── INTERSECTION OBSERVER (Scroll Reveal) — FIXED & ROBUST ──
-(function(){
-  // Selector mencakup SEMUA tipe reveal
-  var selectors = '.reveal-item, .reveal-left, .reveal-right, .reveal-scale';
-
-  function revealAll(){
-    document.querySelectorAll(selectors).forEach(function(el){
-      el.classList.add('revealed');
-    });
-  }
-
-  if('IntersectionObserver' in window){
-    var opts = {
-      threshold: 0,
-      rootMargin: '0px 0px -40px 0px'
-    };
-
-    var observer = new IntersectionObserver(function(entries){
-      entries.forEach(function(entry){
-        if(entry.isIntersecting){
-          entry.target.classList.add('revealed');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, opts);
-
-    document.querySelectorAll(selectors).forEach(function(el){
-      observer.observe(el);
-    });
-
-    // Safety net: reveal semua setelah 2 detik
-    setTimeout(revealAll, 2000);
-
-  } else {
-    // Fallback browser lama
-    revealAll();
-  }
-
-  // Pastikan hero items langsung revealed saat load
-  setTimeout(function(){
-    document.querySelectorAll('.hero .reveal-item, .hero .reveal-left, .hero .reveal-right').forEach(function(el){
-      el.classList.add('revealed');
-    });
-  }, 300);
-})();
-
-// ── SWIPER: TESTIMONIALS ──
-new Swiper('.testiSwiper', {
-  loop: true,
-  slidesPerView: 1.05,
-  spaceBetween: 16,
-  speed: 600,
-  autoplay: { delay: 3500, disableOnInteraction: false, pauseOnMouseEnter: true },
-  grabCursor: true,
-  pagination: { el: '.testiSwiper .swiper-pagination', clickable: true },
-  breakpoints: {
-    640:  { slidesPerView: 1.5, spaceBetween: 20 },
-    900:  { slidesPerView: 2.2, spaceBetween: 24 },
-    1200: { slidesPerView: 3,   spaceBetween: 28 }
-  }
-});
-
-// ── HERO PARTICLES (Canvas) — Bertema material: debu dan percikan ──
-(function(){
-  var wrap = document.getElementById('heroParticles');
-  if(!wrap) return;
-  var canvas = document.createElement('canvas');
-  canvas.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0.3;z-index:1';
-  wrap.appendChild(canvas);
-  var ctx = canvas.getContext('2d');
-  var W, H, particles = [];
-
-  function resize(){
-    W = canvas.width = wrap.offsetWidth;
-    H = canvas.height = wrap.offsetHeight;
-  }
-  window.addEventListener('resize', resize, { passive: true });
-  resize();
-
-  // Berbagai bentuk partikel: debu semen, serpihan bata
-  for(var i = 0; i < 60; i++){
-    var type = i % 3; // 0=bulat(debu), 1=kotak(serpihan), 2=bintik
-    particles.push({
-      x: Math.random() * W, y: Math.random() * H,
-      r: Math.random() * 3 + 0.8,
-      dx: (Math.random() - 0.5) * 0.5,
-      dy: -Math.random() * 0.7 - 0.15,
-      alpha: Math.random() * 0.6 + 0.15,
-      type: type,
-      // warna: oranye (percikan) atau abu (debu semen) atau putih
-      color: type === 0 ? 'rgba(249,115,22,' : (type === 1 ? 'rgba(200,180,160,' : 'rgba(255,220,180,')
-    });
-  }
-
-  function draw(){
-    ctx.clearRect(0, 0, W, H);
-    particles.forEach(function(p){
-      ctx.beginPath();
-      if(p.type === 1){
-        ctx.rect(p.x - p.r, p.y - p.r, p.r * 2, p.r * 2);
-      } else {
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      }
-      ctx.fillStyle = p.color + p.alpha + ')';
-      ctx.fill();
-      p.x += p.dx; p.y += p.dy;
-      if(p.y < -10){ p.y = H + 10; p.x = Math.random() * W; }
-      if(p.x < -10) p.x = W + 10;
-      if(p.x > W + 10) p.x = -10;
-    });
-    requestAnimationFrame(draw);
-  }
-  draw();
-})();
-
-// ── HERO CARD STACK FLOAT ANIMATION ──
-(function(){
-  var cards = document.querySelectorAll('.hcard');
-  cards.forEach(function(card, i){
-    card.style.animationDelay = (i * 0.15) + 's';
-  });
-})();
+/* ── SWIPER ── */
+new Swiper('.x-tswiper',{loop:true,slidesPerView:1.05,spaceBetween:16,speed:600,autoplay:{delay:3800,disableOnInteraction:false,pauseOnMouseEnter:true},grabCursor:true,pagination:{el:'.x-tswiper .swiper-pagination',clickable:true},breakpoints:{640:{slidesPerView:1.5,spaceBetween:20},900:{slidesPerView:2.2,spaceBetween:24},1200:{slidesPerView:3,spaceBetween:28}}});
 </script>
 </body>
 </html>
